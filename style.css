@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: hsl(150, 50%, 15%); /* Dark green background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.game-container {
+  background: #daf5dc; /* Light mint panel */
+  padding: 20px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  color: #1a3a2a; /* Dark green text */
+  box-shadow: 0 8px 20px rgba(56, 142, 60, 0.3);
+}
+
+.game-title {
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #388e3c; /* Forest green title */
+}
+
+.game-status {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #43a047; /* Vibrant green for status */
+}
+
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.cell {
+  width: 90px;
+  height: 90px;
+  background: #81c784; /* Light green cells */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.cell:hover {
+  background: #43a047; /* Darker green on hover */
+  transform: scale(1.05);
+}
+
+.reset-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #4caf50; /* Green button */
+  color: #fff;
+  font-size: 14px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.reset-btn:hover {
+  background: #388e3c;
+  transform: translateY(-2px);
+}
+
+.score-board {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #1a3a2a;
+}
+
+.score-item {
+  text-align: center;
+}
